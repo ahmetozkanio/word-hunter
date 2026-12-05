@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="$lang" dir="$dir">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>$title</title>
+  <meta name="description" content="$description">
+  <meta name="theme-color" content="#0a1120">
+  <meta name="robots" content="index, follow">
+  <meta name="apple-itunes-app" content="app-id=6747953351">
+  <meta name="wh-ga-id" content="$ga_id">
+  <link rel="canonical" href="$canonical">
+$alternates
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="$og_locale">
+  <meta property="og:site_name" content="WordHunter">
+  <meta property="og:title" content="$og_title">
+  <meta property="og:description" content="$description">
+  <meta property="og:url" content="$canonical">
+  <meta property="og:image" content="$site/assets/social-card.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="WordHunter">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="$og_title">
+  <meta name="twitter:description" content="$description">
+  <meta name="twitter:image" content="$site/assets/social-card.jpg">
+  <link rel="icon" href="${root}assets/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="${root}assets/apple-touch-icon.png">
+  <link rel="preload" as="image" href="${root}assets/01-safari-$img.webp" type="image/webp" fetchpriority="high">
+  <link rel="stylesheet" href="${root}styles.css">
+  <script src="${root}app.js" defer></script>
+  $schema
+</head>
+<body>
+  <a class="skip-link" href="#main">$skip</a>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="$home" aria-label="WordHunter" dir="ltr">
+        <img src="${root}assets/app-icon.png" alt="" width="36" height="36">
+        <span><b class="brand-word">Word</b><b class="brand-hunter">Hunter</b></span>
+      </a>
+      <nav class="nav" aria-label="$nav_label">
+        <a class="nav-link" href="#safari">Safari</a>
+        <a class="nav-link" href="#spaced">$sr_kicker</a>
+        <a class="nav-link" href="#features">$nav_features</a>
+        <details class="lang-menu">
+          <summary aria-label="$menu_label">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z"/></svg>
+            <span>$lang_short</span>
+          </summary>
+          <ul>
+$lang_items
+          </ul>
+        </details>
+        <a class="nav-cta" href="$store_url">$nav_download</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <canvas class="word-stream" aria-hidden="true"></canvas>
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="dot" aria-hidden="true"></span>$hero_eyebrow</p>
+          <h1>$hero_title</h1>
+          <p class="lead">$hero_lead</p>
+          <div class="cta-row">
+            <a class="store-button" href="$store_url" aria-label="$store_aria" dir="ltr">
+              <svg viewBox="0 0 24 28" aria-hidden="true"><path d="M19.3 14.9c0-3 2.4-4.5 2.5-4.6-1.4-2.1-3.6-2.3-4.3-2.3-1.8-.2-3.5 1.1-4.4 1.1-.9 0-2.3-1.1-3.8-1.1C6 8 3 10.6 3 14.9c0 2.7 1 5.5 2.3 7.4 1.1 1.6 2.3 3.3 4 3.2 1.6-.1 2.2-1 4.1-1 1.9 0 2.5 1 4.1 1 1.7 0 2.8-1.6 3.8-3.2.9-1.3 1.3-2.6 1.3-2.7-.1 0-3.3-1.3-3.3-4.7ZM16.3 5.9C17.2 4.8 17.8 3.3 17.6 2c-1.3.1-2.9.9-3.8 2-.8.9-1.5 2.4-1.3 3.7 1.5.1 2.9-.7 3.8-1.8Z"/></svg>
+              <span><small>$store_small</small><strong>App Store</strong></span>
+            </a>
+            <p class="cta-note">$cta_note</p>
+          </div>
+          <ul class="platforms" aria-label="$platforms_label">
+            <li>iPhone</li><li>iPad</li>
+          </ul>
+        </div>
+        <div class="hero-visual">
+          <div class="glow" aria-hidden="true"></div>
+          <img class="hero-phone" src="${root}assets/01-safari-$img.webp" alt="$hero_alt" width="695" height="1353" fetchpriority="high">
+          <div class="chip chip-a" aria-hidden="true"><span class="hl" lang="en">$chip_word_a</span> $chip_saved</div>
+          <div class="chip chip-b" aria-hidden="true"><span class="lvl">$chip_level</span> <span lang="en">$chip_word_b</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section steps" id="safari" aria-labelledby="safari-title">
+      <div class="wrap">
+        <p class="kicker">$safari_kicker</p>
+        <h2 id="safari-title">$safari_title</h2>
+        <p class="section-lead">$safari_lead</p>
+        <ol class="step-list">
+          <li><span class="num">1</span><h3>$step1_title</h3><p>$step1_text</p></li>
+          <li><span class="num">2</span><h3>$step2_title</h3><p>$step2_text</p></li>
+          <li><span class="num">3</span><h3>$step3_title</h3><p>$step3_text</p></li>
+        </ol>
+
+        <div class="mac">
+          <div class="mac-copy">
+            <p class="kicker">$mac_kicker</p>
+            <h3>$mac_title</h3>
+            <p>$mac_text</p>
+          </div>
+          <figure class="mac-window" aria-label="$mac_figure" dir="ltr" lang="en">
+            <div class="mac-bar">
+              <span class="lights" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="mac-url">en.wikipedia.org</span>
+            </div>
+            <div class="mac-page">
+              <p class="mac-h">Reference work</p>
+              <p>$mac_p1 <mark>$mac_m1</mark>$mac_p2 <mark>$mac_m2</mark>$mac_p3 <span class="sel">$mac_sel</span> $mac_p4</p>
+              <div class="mac-pop" role="presentation">
+                <img src="${root}assets/app-icon.png" alt="" width="28" height="28">
+                <div><b>$mac_sel</b><small lang="$lang" dir="$dir">$mac_pop</small></div>
+                <span class="check" aria-hidden="true">✓</span>
+              </div>
+            </div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section sr" id="spaced" aria-labelledby="sr-title">
+      <div class="wrap">
+        <p class="kicker">$sr_kicker</p>
+        <h2 id="sr-title">$sr_title</h2>
+        <p class="section-lead">$sr_lead</p>
+
+        <div class="sr-grid">
+          <figure class="sr-chart">
+            <svg viewBox="0 0 417 417" role="img" aria-label="$chart_aria" dir="ltr">
+              <defs><clipPath id="sr-reveal"><rect x="0" y="0" width="417" height="417"/></clipPath></defs>
+              <g class="sr-grid-lines">
+                <path d="M60 97.5H402M60 115.5H402M60 133.5H402M60 151.5H402M60 169.5H402M60 187.5H402M60 205.5H402M60 223.5H402M60 241.5H402M60 259.5H402M60 277.5H402M60 295.5H402M60 313.5H402M60 331.5H402M60 349.5H402"/>
+              </g>
+              <g class="sr-cols">
+                <rect x="60" y="98" width="8" height="252" rx="4"/><rect x="111" y="98" width="8" height="252" rx="4"/><rect x="165" y="98" width="8" height="252" rx="4"/><rect x="218" y="98" width="8" height="252" rx="4"/><rect x="270" y="98" width="8" height="252" rx="4"/><rect x="332" y="98" width="8" height="252" rx="4"/><rect x="394" y="98" width="8" height="252" rx="4"/>
+              </g>
+              <g class="sr-curves faint"><use href="#sr-art"/></g>
+              <g class="sr-curves" clip-path="url(#sr-reveal)">
+                <g id="sr-art">
+                  <path d="M63 349C75 251.5 140.5 196 401 116.5" stroke="#7FCC60" stroke-width="3" fill="none"/>
+                  <path d="M115 99C115 99 117 205.5 169 205.5M64 99C64 99 63 241.5 115 241.5M222 99C222 99 222 157.5 274 157.5M169 99C169 99 170 179 222 179M274 99C274 99 283 136 335 136M335 99.5C335 99.5 346.5 115.5 398.5 115.5" stroke="#FF8800" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 5" fill="none"/>
+                  <circle cx="64" cy="98" r="5" fill="#FF3B30"/><circle cx="115" cy="98" r="5" fill="#FF9500"/><circle cx="169" cy="98" r="5" fill="#FFCC00"/><circle cx="222" cy="98" r="5" fill="#00C7BE"/><circle cx="274" cy="98" r="5" fill="#30B0C7"/><circle cx="336" cy="98" r="5" fill="#34C759"/>
+                </g>
+              </g>
+              <circle class="sr-ring" cx="336" cy="98" r="10"/>
+              <g class="sr-labels">
+                <text x="228" y="58" text-anchor="middle">$chart_points</text>
+                <text x="31" y="224" text-anchor="middle" transform="rotate(-90 31 224)" class="sr-axis">$chart_y</text>
+                <text x="64" y="367" text-anchor="middle">0</text><text x="115" y="367" text-anchor="middle">1</text><text x="169" y="367" text-anchor="middle">3</text><text x="222" y="367" text-anchor="middle">7</text><text x="274" y="367" text-anchor="middle">14</text><text x="336" y="367" text-anchor="middle">28</text>
+                <text x="228" y="395" text-anchor="middle" class="sr-axis">$chart_x</text>
+              </g>
+            </svg>
+            <ul class="sr-legend" aria-hidden="true">
+              <li style="--c:#8e8e93">$level_word 0</li><li style="--c:#ff3b30">$level_word 1</li><li style="--c:#ff9500">$level_word 2</li><li style="--c:#ffcc00">$level_word 3</li><li style="--c:#00c7be">$level_word 4</li><li style="--c:#30b0c7">$level_word 5</li><li style="--c:#34c759">$level_word 6</li>
+            </ul>
+          </figure>
+
+          <div class="sr-timeline">
+            <h3>$tl_title</h3>
+            <ol class="tl">
+              <li style="--c:#8e8e93"><span class="tl-dot"></span><span class="tl-level">$level_word 0</span><span class="tl-text">$tl_0</span><span class="tl-gap" dir="ltr">0</span></li>
+              <li style="--c:#ff3b30"><span class="tl-dot"></span><span class="tl-level">$level_word 1</span><span class="tl-text">$tl_1</span><span class="tl-gap" dir="ltr">+1</span></li>
+              <li style="--c:#ff9500"><span class="tl-dot"></span><span class="tl-level">$level_word 2</span><span class="tl-text">$tl_2</span><span class="tl-gap" dir="ltr">+2</span></li>
+              <li style="--c:#ffcc00"><span class="tl-dot"></span><span class="tl-level">$level_word 3</span><span class="tl-text">$tl_3</span><span class="tl-gap" dir="ltr">+4</span></li>
+              <li style="--c:#00c7be"><span class="tl-dot"></span><span class="tl-level">$level_word 4</span><span class="tl-text">$tl_4</span><span class="tl-gap" dir="ltr">+7</span></li>
+              <li style="--c:#30b0c7"><span class="tl-dot"></span><span class="tl-level">$level_word 5</span><span class="tl-text">$tl_5</span><span class="tl-gap" dir="ltr">+14</span></li>
+              <li style="--c:#34c759"><span class="tl-dot"></span><span class="tl-level">$level_word 6</span><span class="tl-text">$tl_6</span><span class="tl-gap" dir="ltr">✓</span></li>
+            </ol>
+            <p class="tl-sum">$tl_sum</p>
+          </div>
+        </div>
+
+        <div class="sr-cards">
+          <article class="sr-card forgot">
+            <h3>$forgot_title</h3>
+            <p>$forgot_text</p>
+          </article>
+          <article class="sr-card">
+            <h3>$session_title</h3>
+            <ol class="session">
+              <li>$s1</li><li>$s2</li><li>$s3</li><li>$s4</li>
+            </ol>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section features" id="features" aria-labelledby="features-title">
+      <div class="wrap">
+        <p class="kicker">$features_kicker</p>
+        <h2 id="features-title">$features_title</h2>
+
+        <article class="feature">
+          <img src="${root}assets/02-widgets-$img.webp" alt="$f1_alt" width="640" height="1353" loading="lazy">
+          <div class="feature-copy">
+            <p class="tag tag-blue">$f1_tag</p>
+            <h3>$f1_title</h3>
+            <p>$f1_text</p>
+          </div>
+        </article>
+
+        <article class="feature flip">
+          <img src="${root}assets/03-word-cards-$img.webp" alt="$f3_alt" width="640" height="1353" loading="lazy">
+          <div class="feature-copy">
+            <p class="tag tag-orange">$f3_tag</p>
+            <h3>$f3_title</h3>
+            <p>$f3_text</p>
+          </div>
+        </article>
+
+        <article class="feature">
+          <img src="${root}assets/04-share-$img.webp" alt="$f4_alt" width="640" height="1353" loading="lazy">
+          <div class="feature-copy">
+            <p class="tag tag-blue">$f4_tag</p>
+            <h3>$f4_title</h3>
+            <p>$f4_text</p>
+          </div>
+        </article>
+
+        <div class="mini-grid">
+          <article class="mini">
+            <img src="${root}assets/07-study-$img.webp" alt="$m1_alt" width="640" height="1353" loading="lazy">
+            <h3>$m1_title</h3>
+            <p>$m1_text</p>
+          </article>
+          <article class="mini">
+            <img src="${root}assets/06-word-library-$img.webp" alt="$m2_alt" width="640" height="1353" loading="lazy">
+            <h3>$m2_title</h3>
+            <p>$m2_text</p>
+          </article>
+          <article class="mini">
+            <img src="${root}assets/08-daily-goal-$img.webp" alt="$m3_alt" width="640" height="1353" loading="lazy">
+            <h3>$m3_title</h3>
+            <p>$m3_text</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section faq" id="faq" aria-labelledby="faq-title">
+      <div class="wrap faq-wrap">
+        <p class="kicker">$faq_kicker</p>
+        <h2 id="faq-title">$faq_title</h2>
+        <div class="faq-list">
+          <details><summary><h3>$q1</h3></summary><p>$a1</p></details>
+          <details><summary><h3>$q2</h3></summary><p>$a2</p></details>
+          <details><summary><h3>$q3</h3></summary><p>$a3</p></details>
+          <details><summary><h3>$q4</h3></summary><p>$a4</p></details>
+          <details><summary><h3>$q5</h3></summary><p>$a5</p></details>
+          <details><summary><h3>$q6</h3></summary><p>$a6</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section closing" aria-labelledby="closing-title">
+      <div class="wrap closing-card">
+        <img src="${root}assets/app-icon.png" alt="" width="88" height="88" loading="lazy">
+        <h2 id="closing-title">$closing_title</h2>
+        <p>$closing_text</p>
+        <a class="store-button" href="$store_url" aria-label="$store_aria" dir="ltr">
+          <svg viewBox="0 0 24 28" aria-hidden="true"><path d="M19.3 14.9c0-3 2.4-4.5 2.5-4.6-1.4-2.1-3.6-2.3-4.3-2.3-1.8-.2-3.5 1.1-4.4 1.1-.9 0-2.3-1.1-3.8-1.1C6 8 3 10.6 3 14.9c0 2.7 1 5.5 2.3 7.4 1.1 1.6 2.3 3.3 4 3.2 1.6-.1 2.2-1 4.1-1 1.9 0 2.5 1 4.1 1 1.7 0 2.8-1.6 3.8-3.2.9-1.3 1.3-2.6 1.3-2.7-.1 0-3.3-1.3-3.3-4.7ZM16.3 5.9C17.2 4.8 17.8 3.3 17.6 2c-1.3.1-2.9.9-3.8 2-.8.9-1.5 2.4-1.3 3.7 1.5.1 2.9-.7 3.8-1.8Z"/></svg>
+          <span><small>$store_small</small><strong>App Store</strong></span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <p dir="ltr">© 2026 ahmetozkanio · WordHunter</p>
+      <nav aria-label="$footer_label">
+        <a href="https://ahmetozkanio.github.io/privacy-policy/word-hunter.html">$privacy</a>
+        <a href="$store_url">App Store</a>
+        <button class="link-button" type="button" data-consent-open hidden>$cookie_settings</button>
+      </nav>
+    </div>
+    <div class="wrap footer-langs">
+$lang_links
+    </div>
+  </footer>
+
+  <div class="consent" id="consent" role="dialog" aria-live="polite" aria-label="$consent_label" hidden>
+    <p>$consent_text <a href="https://ahmetozkanio.github.io/privacy-policy/word-hunter.html">$privacy</a></p>
+    <div class="consent-actions">
+      <button type="button" class="btn-ghost" data-consent="denied">$consent_decline</button>
+      <button type="button" class="btn-solid" data-consent="granted">$consent_accept</button>
+    </div>
+  </div>
+</body>
+</html>
